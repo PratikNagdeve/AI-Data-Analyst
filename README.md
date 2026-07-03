@@ -71,7 +71,7 @@ AI-Data-Analyst/
 Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/PratikNagdeve/AI-Data-Analyst
 cd AI-Data-Analyst
 ```
 
@@ -119,23 +119,11 @@ The application will open in your default browser.
 
 ---
 
-## 📸 Screenshots
 
-Add screenshots after deployment.
-
-Example:
-
-* Home Page
-* Dataset Preview
-* Data Quality Report
-* Interactive Charts
-* AI Insights
-
----
 
 ## 🌐 Live Demo
 
-Coming Soon
+https://ai-data-analyst-pratiknagdeve.streamlit.app/
 
 ---
 
